@@ -1,6 +1,8 @@
 {
   "name": "oored-website",
   "version": "1.0.0",
-  "description": "Ooredoo Recharge Website",
-  "private": true
+  "description": "Ooredoo Recharge Website - Angular Application",
+  "scripts": {
+    "start": "python -m http.server 3000"
+  }
 }
